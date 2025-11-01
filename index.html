@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Desafios matemáticos</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'> 
+    <!-- type='text/css': O tipo de ficheiro é CSS (hoje em dia pode ser omitido, mas é correto). media='screen': Aplica o CSS apenas quando o site é visto num ecrã (computador, telemóvel). Não afeta impressão, por exemplo. -->
+    <script src='script.js' defer></script>
+</head>
+
+<body>
+<img src="inicio1.png" alt="Diferentes simcolos matemáticos">
+<h1>Desafios matemáticos</h1>
+<p>Bem vind@ ao nosso site. Aqui terás acesso a várias ferramentas que te permitem fazer diferentes cálculos. Lê as instruções de cada um e coloca os valores que pretentes. </p>
+<p>Observa então os resultados das diversas operações. Boa sorte!</p>
+
+<hr>
+<p>Desafio 1 - Número e o seu sucessor</p>
+<p>Coloca um número e recebe o valor do seu sucessor</p>
+
+<form name="exercicio_001"> <!--Sucessor de um número-->
+    <label for="input_a">Número</label>
+    <input type="text" id="input_a">
+
+    <label for="output_a">Sucessor</label>
+    <input type="text" id="output_a">
+    <br>
+    <button type="button" onclick="somar()">Escrever</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+
+<hr>
+<p>Desafio 2 - Número e o seu antecessor</p>
+<p>Coloca um número e recebe o valor do seu antecessor</p>
+
+<form name="exercicio_002"> <!--Antecessor de um número-->
+    <label for="input_b">Número</label>
+    <input type="text" id="input_b">
+
+    <label for="output_b">Antecessor</label>
+    <input type="text" id="output_b">
+    <br>
+    <button type="button" onclick="subtrair()">Escrever</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+<hr>
+<p>Desafio 3 - Área e perímetro de um retângulo</p>
+<p>Coloca o valor correspondente à base e altura de um triângulo e recebe o valor da sua área e do perímetro</p>
+
+<form name="exercicio_003">  <!--Calcular a área e perímetro retângulo -->
+    <label for="base">Base</label>
+    <input type="text" id="base">
+
+    <label for="altura">Altura</label>
+    <input type="text" id="altura">
+
+    <label for="area1">Área</label>
+    <input type="text" id="area1" readonly>
+    <br>
+    
+    <label for="perimetro1">Perímetro</label>
+    <input type="text" id="perimetro1" readonly>
+    <br>
+
+    <button type="button" onclick="calcularRect()">Calcular</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+<hr>
+<p>Desafio 4 - Idade de anos para dias</p>
+<p>Coloca uma idade em anos e recebe a idade em dias</p>
+
+<form name="exercicio_004">  <!--Calcular idade em dias -->
+    <label for="idadeanos">Idade em anos</label>
+    <input type="text" id="idadeanos">
+
+    <label for="dias">Dias</label>
+    <input type="text" id="dias" readonly>
+    <br>
+
+    <button type="button" onclick="calcular_dias()">Calcular</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+
+<hr>
+<p>Desafio 5 - Idade de dias para anos</p>
+<p>Coloca uma idade em dias e recebe a correspondência em anos, arredondada às unidades</p>
+
+<form name="exercicio_005">  <!--Calcular idade em anos -->
+    <label for="idadedias">Idade em dias</label>
+    <input type="text" id="idadedias">
+
+    <label for="anos">Anos</label>
+    <input type="text" id="anos" readonly>
+    <br>
+
+    <button type="button" onclick="calcular_anos()">Calcular</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+
+<hr>
+<p>Desafio 6 - Hora dos descontos</p>
+<p>Coloca um preço e recebe o seu valor com 10% de desconto</p>
+
+<form name="exercicio_006">
+  <label for="preco">Preço do produto</label>
+  <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 10px;">
+    <input type="text" id="preco">
+    <select id="moeda" style="padding: 5px;">
+        <option value="€">🇪🇺 €</option>
+        <option value="$">🇺🇸 $</option>
+        <option value="£">🇬🇧 £</option>
+        <option value="R$">🇧🇷 R$</option>
+        <option value="¥">🇯🇵 ¥</option>
+        <option value="₩">🇰🇷 ₩</option>
+        <option value="₽">🇷🇺 ₽</option>
+        <option value="₹">🇮🇳 ₹</option>
+    </select>
+  </div>
+
+  <label for="desconto">Preço do produto com 10% de desconto</label>
+  <input type="text" id="desconto" readonly>
+  <br>
+
+  <button type="button" onclick="calcular_desconto()">Calcular</button>
+  <button type="button" onclick="limpar_preco()">Limpar</button>
+</form>
+
+
+<hr>
+<p>Desafio 7 - Contas matemáticas</p>
+<p>Coloca um número e recebe o valor da sua metade, dobro, quadrado e cubo</p>
+
+<form name="exercicio_007">  <!--Calcular a metade, dobro, ao quadrado ao cubo -->
+    <label for="numero">Número</label>
+    <input type="text" id="numero">
+
+    <label for="metade">Metade</label>
+    <input type="text" id="metade" readonly>
+    <br>
+    
+    <label for="dobro">Dobro</label>
+    <input type="text" id="dobro" readonly>
+    <br>
+    
+    <label for="quadrado">Quadrado</label>
+    <input type="text" id="quadrado" readonly>
+    <br>
+    
+    <label for="cubo">Cubo</label>
+    <input type="text" id="cubo" readonly>
+    <br>
+    
+    <button type="button" onclick="calcularNum()">Calcular</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+
+<hr>
+<p>Desafio 8 - Área e perímetro de um círculo</p>
+<p>Coloca o valor do raio de um círculo e recebe o valor da área e perímetro, arredondado às centésimas</p>
+
+<form name="exercicio_008">  <!--Calcular a área e perímetro r -->
+    <label for="raio">Raio</label>
+    <input type="text" id="raio">
+
+    <label for="area2">Área</label>
+    <input type="text" id="area2" readonly>
+    <br>
+    
+    <label for="perimetro2">Perímetro</label>
+    <input type="text" id="perimetro2" readonly>
+    <br>
+
+    <button type="button" onclick="calcularCirc()">Calcular</button>
+    <button id="limpar" onclick="limpar_geral()">Limpar</button>
+</form>
+
+</body>
+</html>

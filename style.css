@@ -1,0 +1,109 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    background-color: #aa6161;
+    margin: 0;
+    padding: 40px;
+}
+
+img {
+    display: flex;
+    width: 250px;
+    height: auto;
+    margin: 0 auto 20px auto;
+}
+
+p {
+    text-align: center;
+    color: #fff;
+    font-size: 18px;
+}
+ 
+h1 {
+    text-align: center;
+    color: #fff;
+
+}
+
+/* ===== Separadores entre formulários ===== */
+hr {
+    border: none;
+    border-top: 2px solid #eaa4a4;
+    margin: 40px 0;
+}
+
+/* ===== Cada formulário ===== */
+form {
+    background-color: #e4dbdb;
+    padding: 20px 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* ===== Labels e inputs ===== */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+    color: #444;
+}
+
+input[type="text"] {
+    display: flex;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 4px;
+    margin-left: -10px;
+    transition: all 0.3s ease;
+}
+
+/* ===== Efeito de foco ===== */
+input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+    outline: none;
+}
+
+/* ===== Botões ===== */
+button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    background-color: #973a3a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: rgb(102, 28, 28);
+}
+
+/* ===== Espaçamento entre inputs e botões ===== */
+br {
+    display: none; /* remove as quebras de linha para layout mais limpo */
+}
+
+/* ===== Layout mais espaçado ===== */
+form input + label {
+    margin-top: 15px;
+}
+
+/* ===== Responsivo (mobile) ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+}
